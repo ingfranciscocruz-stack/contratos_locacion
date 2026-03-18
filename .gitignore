@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.log
+knowledge_base/*.pdf
+knowledge_base/*.txt
+knowledge_base/*.docx
